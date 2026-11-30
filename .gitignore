@@ -4,3 +4,6 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# WRDS raw data (license: do not share)
+data/wrds/
