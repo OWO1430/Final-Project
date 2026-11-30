@@ -1,0 +1,8 @@
+numpy
+pandas
+statsmodels
+matplotlib
+openpyxl
+xlrd
+Jinja2
+ipykernel
