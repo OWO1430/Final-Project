@@ -1,0 +1,1081 @@
+estimator,factor,variable_a,variable_b,correlation
+Historical 60m,HML,mean,mean,1.0
+Historical 60m,HML,mean,variance,-0.17624991319451538
+Historical 60m,HML,mean,beta,-0.15710163585750422
+Historical 60m,HML,mean,market_mean,0.09331378659446732
+Historical 60m,HML,mean,market_variance,-0.009124109484016174
+Historical 60m,HML,mean,market_beta,-0.053623552825415255
+Historical 60m,HML,variance,mean,-0.17624991319451538
+Historical 60m,HML,variance,variance,1.0
+Historical 60m,HML,variance,beta,-0.03868295272657133
+Historical 60m,HML,variance,market_mean,0.027704702758585494
+Historical 60m,HML,variance,market_variance,0.28368817495213805
+Historical 60m,HML,variance,market_beta,0.06232264010982018
+Historical 60m,HML,beta,mean,-0.15710163585750422
+Historical 60m,HML,beta,variance,-0.03868295272657133
+Historical 60m,HML,beta,beta,1.0
+Historical 60m,HML,beta,market_mean,0.03847097273864426
+Historical 60m,HML,beta,market_variance,0.06242848887155225
+Historical 60m,HML,beta,market_beta,0.1683752233242552
+Historical 60m,HML,market_mean,mean,0.09331378659446732
+Historical 60m,HML,market_mean,variance,0.027704702758585494
+Historical 60m,HML,market_mean,beta,0.03847097273864426
+Historical 60m,HML,market_mean,market_mean,1.0
+Historical 60m,HML,market_mean,market_variance,0.32674841961989226
+Historical 60m,HML,market_mean,market_beta,-0.40420541404758875
+Historical 60m,HML,market_variance,mean,-0.009124109484016174
+Historical 60m,HML,market_variance,variance,0.28368817495213805
+Historical 60m,HML,market_variance,beta,0.06242848887155225
+Historical 60m,HML,market_variance,market_mean,0.32674841961989226
+Historical 60m,HML,market_variance,market_variance,1.0
+Historical 60m,HML,market_variance,market_beta,-0.14194893839619588
+Historical 60m,HML,market_beta,mean,-0.053623552825415255
+Historical 60m,HML,market_beta,variance,0.06232264010982018
+Historical 60m,HML,market_beta,beta,0.1683752233242552
+Historical 60m,HML,market_beta,market_mean,-0.40420541404758875
+Historical 60m,HML,market_beta,market_variance,-0.14194893839619588
+Historical 60m,HML,market_beta,market_beta,1.0
+Historical 60m,RMW,mean,mean,1.0
+Historical 60m,RMW,mean,variance,-0.17624991319451538
+Historical 60m,RMW,mean,beta,0.6112600026102535
+Historical 60m,RMW,mean,market_mean,0.09331378659446732
+Historical 60m,RMW,mean,market_variance,-0.009124109484016174
+Historical 60m,RMW,mean,market_beta,0.12073363169976513
+Historical 60m,RMW,variance,mean,-0.17624991319451538
+Historical 60m,RMW,variance,variance,1.0
+Historical 60m,RMW,variance,beta,0.07284459651253952
+Historical 60m,RMW,variance,market_mean,0.027704702758585494
+Historical 60m,RMW,variance,market_variance,0.28368817495213805
+Historical 60m,RMW,variance,market_beta,0.08861301396209957
+Historical 60m,RMW,beta,mean,0.6112600026102535
+Historical 60m,RMW,beta,variance,0.07284459651253952
+Historical 60m,RMW,beta,beta,1.0
+Historical 60m,RMW,beta,market_mean,0.11512637092320117
+Historical 60m,RMW,beta,market_variance,0.06856170817219844
+Historical 60m,RMW,beta,market_beta,0.07411696777471453
+Historical 60m,RMW,market_mean,mean,0.09331378659446732
+Historical 60m,RMW,market_mean,variance,0.027704702758585494
+Historical 60m,RMW,market_mean,beta,0.11512637092320117
+Historical 60m,RMW,market_mean,market_mean,1.0
+Historical 60m,RMW,market_mean,market_variance,0.32674841961989226
+Historical 60m,RMW,market_mean,market_beta,-0.277290756782944
+Historical 60m,RMW,market_variance,mean,-0.009124109484016174
+Historical 60m,RMW,market_variance,variance,0.28368817495213805
+Historical 60m,RMW,market_variance,beta,0.06856170817219844
+Historical 60m,RMW,market_variance,market_mean,0.32674841961989226
+Historical 60m,RMW,market_variance,market_variance,1.0
+Historical 60m,RMW,market_variance,market_beta,-0.37352593172840337
+Historical 60m,RMW,market_beta,mean,0.12073363169976513
+Historical 60m,RMW,market_beta,variance,0.08861301396209957
+Historical 60m,RMW,market_beta,beta,0.07411696777471453
+Historical 60m,RMW,market_beta,market_mean,-0.277290756782944
+Historical 60m,RMW,market_beta,market_variance,-0.37352593172840337
+Historical 60m,RMW,market_beta,market_beta,1.0
+Historical 60m,CMA,mean,mean,1.0
+Historical 60m,CMA,mean,variance,-0.17624991319451538
+Historical 60m,CMA,mean,beta,-0.377442921822094
+Historical 60m,CMA,mean,market_mean,0.09331378659446732
+Historical 60m,CMA,mean,market_variance,-0.009124109484016174
+Historical 60m,CMA,mean,market_beta,-0.12011142399273378
+Historical 60m,CMA,variance,mean,-0.17624991319451538
+Historical 60m,CMA,variance,variance,1.0
+Historical 60m,CMA,variance,beta,-0.1758933369415199
+Historical 60m,CMA,variance,market_mean,0.027704702758585494
+Historical 60m,CMA,variance,market_variance,0.28368817495213805
+Historical 60m,CMA,variance,market_beta,0.013319664000410462
+Historical 60m,CMA,beta,mean,-0.377442921822094
+Historical 60m,CMA,beta,variance,-0.1758933369415199
+Historical 60m,CMA,beta,beta,1.0
+Historical 60m,CMA,beta,market_mean,0.008722875028464796
+Historical 60m,CMA,beta,market_variance,0.04232132504047118
+Historical 60m,CMA,beta,market_beta,0.12438113836130678
+Historical 60m,CMA,market_mean,mean,0.09331378659446732
+Historical 60m,CMA,market_mean,variance,0.027704702758585494
+Historical 60m,CMA,market_mean,beta,0.008722875028464796
+Historical 60m,CMA,market_mean,market_mean,1.0
+Historical 60m,CMA,market_mean,market_variance,0.32674841961989226
+Historical 60m,CMA,market_mean,market_beta,-0.41706411421730755
+Historical 60m,CMA,market_variance,mean,-0.009124109484016174
+Historical 60m,CMA,market_variance,variance,0.28368817495213805
+Historical 60m,CMA,market_variance,beta,0.04232132504047118
+Historical 60m,CMA,market_variance,market_mean,0.32674841961989226
+Historical 60m,CMA,market_variance,market_variance,1.0
+Historical 60m,CMA,market_variance,market_beta,-0.26107721372519194
+Historical 60m,CMA,market_beta,mean,-0.12011142399273378
+Historical 60m,CMA,market_beta,variance,0.013319664000410462
+Historical 60m,CMA,market_beta,beta,0.12438113836130678
+Historical 60m,CMA,market_beta,market_mean,-0.41706411421730755
+Historical 60m,CMA,market_beta,market_variance,-0.26107721372519194
+Historical 60m,CMA,market_beta,market_beta,1.0
+Historical 60m,UMD,mean,mean,1.0
+Historical 60m,UMD,mean,variance,-0.17624991319451538
+Historical 60m,UMD,mean,beta,0.24105430448652443
+Historical 60m,UMD,mean,market_mean,0.09331378659446732
+Historical 60m,UMD,mean,market_variance,-0.009124109484016174
+Historical 60m,UMD,mean,market_beta,0.05313910380720051
+Historical 60m,UMD,variance,mean,-0.17624991319451538
+Historical 60m,UMD,variance,variance,1.0
+Historical 60m,UMD,variance,beta,-0.2635897986849628
+Historical 60m,UMD,variance,market_mean,0.027704702758585494
+Historical 60m,UMD,variance,market_variance,0.28368817495213805
+Historical 60m,UMD,variance,market_beta,-0.06161816126951388
+Historical 60m,UMD,beta,mean,0.24105430448652443
+Historical 60m,UMD,beta,variance,-0.2635897986849628
+Historical 60m,UMD,beta,beta,1.0
+Historical 60m,UMD,beta,market_mean,0.05234802987130621
+Historical 60m,UMD,beta,market_variance,-0.01650423955473664
+Historical 60m,UMD,beta,market_beta,0.1847837915542355
+Historical 60m,UMD,market_mean,mean,0.09331378659446732
+Historical 60m,UMD,market_mean,variance,0.027704702758585494
+Historical 60m,UMD,market_mean,beta,0.05234802987130621
+Historical 60m,UMD,market_mean,market_mean,1.0
+Historical 60m,UMD,market_mean,market_variance,0.32674841961989226
+Historical 60m,UMD,market_mean,market_beta,-0.07625684270114447
+Historical 60m,UMD,market_variance,mean,-0.009124109484016174
+Historical 60m,UMD,market_variance,variance,0.28368817495213805
+Historical 60m,UMD,market_variance,beta,-0.01650423955473664
+Historical 60m,UMD,market_variance,market_mean,0.32674841961989226
+Historical 60m,UMD,market_variance,market_variance,1.0
+Historical 60m,UMD,market_variance,market_beta,-0.4186448998253407
+Historical 60m,UMD,market_beta,mean,0.05313910380720051
+Historical 60m,UMD,market_beta,variance,-0.06161816126951388
+Historical 60m,UMD,market_beta,beta,0.1847837915542355
+Historical 60m,UMD,market_beta,market_mean,-0.07625684270114447
+Historical 60m,UMD,market_beta,market_variance,-0.4186448998253407
+Historical 60m,UMD,market_beta,market_beta,1.0
+Historical 60m,BAB,mean,mean,1.0
+Historical 60m,BAB,mean,variance,-0.17624991319451538
+Historical 60m,BAB,mean,beta,
+Historical 60m,BAB,mean,market_mean,0.09331378659446732
+Historical 60m,BAB,mean,market_variance,-0.009124109484016174
+Historical 60m,BAB,mean,market_beta,
+Historical 60m,BAB,variance,mean,-0.17624991319451538
+Historical 60m,BAB,variance,variance,1.0
+Historical 60m,BAB,variance,beta,
+Historical 60m,BAB,variance,market_mean,0.027704702758585494
+Historical 60m,BAB,variance,market_variance,0.28368817495213805
+Historical 60m,BAB,variance,market_beta,
+Historical 60m,BAB,beta,mean,
+Historical 60m,BAB,beta,variance,
+Historical 60m,BAB,beta,beta,
+Historical 60m,BAB,beta,market_mean,
+Historical 60m,BAB,beta,market_variance,
+Historical 60m,BAB,beta,market_beta,
+Historical 60m,BAB,market_mean,mean,0.09331378659446732
+Historical 60m,BAB,market_mean,variance,0.027704702758585494
+Historical 60m,BAB,market_mean,beta,
+Historical 60m,BAB,market_mean,market_mean,1.0
+Historical 60m,BAB,market_mean,market_variance,0.32674841961989226
+Historical 60m,BAB,market_mean,market_beta,
+Historical 60m,BAB,market_variance,mean,-0.009124109484016174
+Historical 60m,BAB,market_variance,variance,0.28368817495213805
+Historical 60m,BAB,market_variance,beta,
+Historical 60m,BAB,market_variance,market_mean,0.32674841961989226
+Historical 60m,BAB,market_variance,market_variance,1.0
+Historical 60m,BAB,market_variance,market_beta,
+Historical 60m,BAB,market_beta,mean,
+Historical 60m,BAB,market_beta,variance,
+Historical 60m,BAB,market_beta,beta,
+Historical 60m,BAB,market_beta,market_mean,
+Historical 60m,BAB,market_beta,market_variance,
+Historical 60m,BAB,market_beta,market_beta,
+Historical 60m,TAN,mean,mean,1.0
+Historical 60m,TAN,mean,variance,-0.17624991319451538
+Historical 60m,TAN,mean,beta,0.08731001890395843
+Historical 60m,TAN,mean,market_mean,0.09331378659446732
+Historical 60m,TAN,mean,market_variance,-0.009124109484016174
+Historical 60m,TAN,mean,market_beta,-0.05989359536225597
+Historical 60m,TAN,variance,mean,-0.17624991319451538
+Historical 60m,TAN,variance,variance,1.0
+Historical 60m,TAN,variance,beta,-0.22227897883000144
+Historical 60m,TAN,variance,market_mean,0.027704702758585494
+Historical 60m,TAN,variance,market_variance,0.28368817495213805
+Historical 60m,TAN,variance,market_beta,0.019550694899311053
+Historical 60m,TAN,beta,mean,0.08731001890395843
+Historical 60m,TAN,beta,variance,-0.22227897883000144
+Historical 60m,TAN,beta,beta,1.0
+Historical 60m,TAN,beta,market_mean,0.06663987157000494
+Historical 60m,TAN,beta,market_variance,0.04046463619162481
+Historical 60m,TAN,beta,market_beta,0.12323800306216534
+Historical 60m,TAN,market_mean,mean,0.09331378659446732
+Historical 60m,TAN,market_mean,variance,0.027704702758585494
+Historical 60m,TAN,market_mean,beta,0.06663987157000494
+Historical 60m,TAN,market_mean,market_mean,1.0
+Historical 60m,TAN,market_mean,market_variance,0.32674841961989226
+Historical 60m,TAN,market_mean,market_beta,0.7350292846047435
+Historical 60m,TAN,market_variance,mean,-0.009124109484016174
+Historical 60m,TAN,market_variance,variance,0.28368817495213805
+Historical 60m,TAN,market_variance,beta,0.04046463619162481
+Historical 60m,TAN,market_variance,market_mean,0.32674841961989226
+Historical 60m,TAN,market_variance,market_variance,1.0
+Historical 60m,TAN,market_variance,market_beta,0.5085896836395333
+Historical 60m,TAN,market_beta,mean,-0.05989359536225597
+Historical 60m,TAN,market_beta,variance,0.019550694899311053
+Historical 60m,TAN,market_beta,beta,0.12323800306216534
+Historical 60m,TAN,market_beta,market_mean,0.7350292846047435
+Historical 60m,TAN,market_beta,market_variance,0.5085896836395333
+Historical 60m,TAN,market_beta,market_beta,1.0
+Ridge,HML,mean,mean,1.0
+Ridge,HML,mean,variance,-0.3860380323197938
+Ridge,HML,mean,beta,0.6023141782448879
+Ridge,HML,mean,market_mean,0.3429521959970606
+Ridge,HML,mean,market_variance,-0.29840074585344123
+Ridge,HML,mean,market_beta,0.06798150063059279
+Ridge,HML,variance,mean,-0.3860380323197938
+Ridge,HML,variance,variance,1.0
+Ridge,HML,variance,beta,-0.03868295272657133
+Ridge,HML,variance,market_mean,-0.4921074658464301
+Ridge,HML,variance,market_variance,0.28368817495213805
+Ridge,HML,variance,market_beta,0.06232264010982018
+Ridge,HML,beta,mean,0.6023141782448879
+Ridge,HML,beta,variance,-0.03868295272657133
+Ridge,HML,beta,beta,1.0
+Ridge,HML,beta,market_mean,0.10045641252418003
+Ridge,HML,beta,market_variance,0.06242848887155225
+Ridge,HML,beta,market_beta,0.1683752233242552
+Ridge,HML,market_mean,mean,0.3429521959970606
+Ridge,HML,market_mean,variance,-0.4921074658464301
+Ridge,HML,market_mean,beta,0.10045641252418003
+Ridge,HML,market_mean,market_mean,1.0
+Ridge,HML,market_mean,market_variance,-0.2651342143183353
+Ridge,HML,market_mean,market_beta,0.20124799909258867
+Ridge,HML,market_variance,mean,-0.29840074585344123
+Ridge,HML,market_variance,variance,0.28368817495213805
+Ridge,HML,market_variance,beta,0.06242848887155225
+Ridge,HML,market_variance,market_mean,-0.2651342143183353
+Ridge,HML,market_variance,market_variance,1.0
+Ridge,HML,market_variance,market_beta,-0.14194893839619588
+Ridge,HML,market_beta,mean,0.06798150063059279
+Ridge,HML,market_beta,variance,0.06232264010982018
+Ridge,HML,market_beta,beta,0.1683752233242552
+Ridge,HML,market_beta,market_mean,0.20124799909258867
+Ridge,HML,market_beta,market_variance,-0.14194893839619588
+Ridge,HML,market_beta,market_beta,1.0
+Ridge,RMW,mean,mean,1.0
+Ridge,RMW,mean,variance,-0.3860380323197938
+Ridge,RMW,mean,beta,-0.017819894662170016
+Ridge,RMW,mean,market_mean,0.3429521959970606
+Ridge,RMW,mean,market_variance,-0.29840074585344123
+Ridge,RMW,mean,market_beta,-0.029169823684409135
+Ridge,RMW,variance,mean,-0.3860380323197938
+Ridge,RMW,variance,variance,1.0
+Ridge,RMW,variance,beta,0.07284459651253952
+Ridge,RMW,variance,market_mean,-0.4921074658464301
+Ridge,RMW,variance,market_variance,0.28368817495213805
+Ridge,RMW,variance,market_beta,0.08861301396209957
+Ridge,RMW,beta,mean,-0.017819894662170016
+Ridge,RMW,beta,variance,0.07284459651253952
+Ridge,RMW,beta,beta,1.0
+Ridge,RMW,beta,market_mean,-0.017884025515879812
+Ridge,RMW,beta,market_variance,0.06856170817219844
+Ridge,RMW,beta,market_beta,0.07411696777471453
+Ridge,RMW,market_mean,mean,0.3429521959970606
+Ridge,RMW,market_mean,variance,-0.4921074658464301
+Ridge,RMW,market_mean,beta,-0.017884025515879812
+Ridge,RMW,market_mean,market_mean,1.0
+Ridge,RMW,market_mean,market_variance,-0.2651342143183353
+Ridge,RMW,market_mean,market_beta,-0.29797827366399804
+Ridge,RMW,market_variance,mean,-0.29840074585344123
+Ridge,RMW,market_variance,variance,0.28368817495213805
+Ridge,RMW,market_variance,beta,0.06856170817219844
+Ridge,RMW,market_variance,market_mean,-0.2651342143183353
+Ridge,RMW,market_variance,market_variance,1.0
+Ridge,RMW,market_variance,market_beta,-0.37352593172840337
+Ridge,RMW,market_beta,mean,-0.029169823684409135
+Ridge,RMW,market_beta,variance,0.08861301396209957
+Ridge,RMW,market_beta,beta,0.07411696777471453
+Ridge,RMW,market_beta,market_mean,-0.29797827366399804
+Ridge,RMW,market_beta,market_variance,-0.37352593172840337
+Ridge,RMW,market_beta,market_beta,1.0
+Ridge,CMA,mean,mean,1.0
+Ridge,CMA,mean,variance,-0.3860380323197938
+Ridge,CMA,mean,beta,0.5138918454721089
+Ridge,CMA,mean,market_mean,0.3429521959970606
+Ridge,CMA,mean,market_variance,-0.29840074585344123
+Ridge,CMA,mean,market_beta,0.1395942745335614
+Ridge,CMA,variance,mean,-0.3860380323197938
+Ridge,CMA,variance,variance,1.0
+Ridge,CMA,variance,beta,-0.1758933369415199
+Ridge,CMA,variance,market_mean,-0.4921074658464301
+Ridge,CMA,variance,market_variance,0.28368817495213805
+Ridge,CMA,variance,market_beta,0.013319664000410462
+Ridge,CMA,beta,mean,0.5138918454721089
+Ridge,CMA,beta,variance,-0.1758933369415199
+Ridge,CMA,beta,beta,1.0
+Ridge,CMA,beta,market_mean,0.1490273056851285
+Ridge,CMA,beta,market_variance,0.04232132504047118
+Ridge,CMA,beta,market_beta,0.12438113836130678
+Ridge,CMA,market_mean,mean,0.3429521959970606
+Ridge,CMA,market_mean,variance,-0.4921074658464301
+Ridge,CMA,market_mean,beta,0.1490273056851285
+Ridge,CMA,market_mean,market_mean,1.0
+Ridge,CMA,market_mean,market_variance,-0.2651342143183353
+Ridge,CMA,market_mean,market_beta,0.18288597160025485
+Ridge,CMA,market_variance,mean,-0.29840074585344123
+Ridge,CMA,market_variance,variance,0.28368817495213805
+Ridge,CMA,market_variance,beta,0.04232132504047118
+Ridge,CMA,market_variance,market_mean,-0.2651342143183353
+Ridge,CMA,market_variance,market_variance,1.0
+Ridge,CMA,market_variance,market_beta,-0.26107721372519194
+Ridge,CMA,market_beta,mean,0.1395942745335614
+Ridge,CMA,market_beta,variance,0.013319664000410462
+Ridge,CMA,market_beta,beta,0.12438113836130678
+Ridge,CMA,market_beta,market_mean,0.18288597160025485
+Ridge,CMA,market_beta,market_variance,-0.26107721372519194
+Ridge,CMA,market_beta,market_beta,1.0
+Ridge,UMD,mean,mean,1.0
+Ridge,UMD,mean,variance,-0.3860380323197938
+Ridge,UMD,mean,beta,0.17080856664076574
+Ridge,UMD,mean,market_mean,0.3429521959970606
+Ridge,UMD,mean,market_variance,-0.29840074585344123
+Ridge,UMD,mean,market_beta,0.14755555369422038
+Ridge,UMD,variance,mean,-0.3860380323197938
+Ridge,UMD,variance,variance,1.0
+Ridge,UMD,variance,beta,-0.2635897986849628
+Ridge,UMD,variance,market_mean,-0.4921074658464301
+Ridge,UMD,variance,market_variance,0.28368817495213805
+Ridge,UMD,variance,market_beta,-0.06161816126951388
+Ridge,UMD,beta,mean,0.17080856664076574
+Ridge,UMD,beta,variance,-0.2635897986849628
+Ridge,UMD,beta,beta,1.0
+Ridge,UMD,beta,market_mean,0.11599572316768693
+Ridge,UMD,beta,market_variance,-0.01650423955473664
+Ridge,UMD,beta,market_beta,0.1847837915542355
+Ridge,UMD,market_mean,mean,0.3429521959970606
+Ridge,UMD,market_mean,variance,-0.4921074658464301
+Ridge,UMD,market_mean,beta,0.11599572316768693
+Ridge,UMD,market_mean,market_mean,1.0
+Ridge,UMD,market_mean,market_variance,-0.2651342143183353
+Ridge,UMD,market_mean,market_beta,0.004445428903542815
+Ridge,UMD,market_variance,mean,-0.29840074585344123
+Ridge,UMD,market_variance,variance,0.28368817495213805
+Ridge,UMD,market_variance,beta,-0.01650423955473664
+Ridge,UMD,market_variance,market_mean,-0.2651342143183353
+Ridge,UMD,market_variance,market_variance,1.0
+Ridge,UMD,market_variance,market_beta,-0.4186448998253407
+Ridge,UMD,market_beta,mean,0.14755555369422038
+Ridge,UMD,market_beta,variance,-0.06161816126951388
+Ridge,UMD,market_beta,beta,0.1847837915542355
+Ridge,UMD,market_beta,market_mean,0.004445428903542815
+Ridge,UMD,market_beta,market_variance,-0.4186448998253407
+Ridge,UMD,market_beta,market_beta,1.0
+Ridge,BAB,mean,mean,1.0
+Ridge,BAB,mean,variance,-0.3860380323197938
+Ridge,BAB,mean,beta,
+Ridge,BAB,mean,market_mean,0.3429521959970606
+Ridge,BAB,mean,market_variance,-0.29840074585344123
+Ridge,BAB,mean,market_beta,
+Ridge,BAB,variance,mean,-0.3860380323197938
+Ridge,BAB,variance,variance,1.0
+Ridge,BAB,variance,beta,
+Ridge,BAB,variance,market_mean,-0.4921074658464301
+Ridge,BAB,variance,market_variance,0.28368817495213805
+Ridge,BAB,variance,market_beta,
+Ridge,BAB,beta,mean,
+Ridge,BAB,beta,variance,
+Ridge,BAB,beta,beta,
+Ridge,BAB,beta,market_mean,
+Ridge,BAB,beta,market_variance,
+Ridge,BAB,beta,market_beta,
+Ridge,BAB,market_mean,mean,0.3429521959970606
+Ridge,BAB,market_mean,variance,-0.4921074658464301
+Ridge,BAB,market_mean,beta,
+Ridge,BAB,market_mean,market_mean,1.0
+Ridge,BAB,market_mean,market_variance,-0.2651342143183353
+Ridge,BAB,market_mean,market_beta,
+Ridge,BAB,market_variance,mean,-0.29840074585344123
+Ridge,BAB,market_variance,variance,0.28368817495213805
+Ridge,BAB,market_variance,beta,
+Ridge,BAB,market_variance,market_mean,-0.2651342143183353
+Ridge,BAB,market_variance,market_variance,1.0
+Ridge,BAB,market_variance,market_beta,
+Ridge,BAB,market_beta,mean,
+Ridge,BAB,market_beta,variance,
+Ridge,BAB,market_beta,beta,
+Ridge,BAB,market_beta,market_mean,
+Ridge,BAB,market_beta,market_variance,
+Ridge,BAB,market_beta,market_beta,
+Ridge,TAN,mean,mean,1.0
+Ridge,TAN,mean,variance,-0.3860380323197938
+Ridge,TAN,mean,beta,0.27193675259661837
+Ridge,TAN,mean,market_mean,0.3429521959970606
+Ridge,TAN,mean,market_variance,-0.29840074585344123
+Ridge,TAN,mean,market_beta,-0.00015157420580600572
+Ridge,TAN,variance,mean,-0.3860380323197938
+Ridge,TAN,variance,variance,1.0
+Ridge,TAN,variance,beta,-0.22227897883000144
+Ridge,TAN,variance,market_mean,-0.4921074658464301
+Ridge,TAN,variance,market_variance,0.28368817495213805
+Ridge,TAN,variance,market_beta,0.019550694899311053
+Ridge,TAN,beta,mean,0.27193675259661837
+Ridge,TAN,beta,variance,-0.22227897883000144
+Ridge,TAN,beta,beta,1.0
+Ridge,TAN,beta,market_mean,0.13595001525079695
+Ridge,TAN,beta,market_variance,0.04046463619162481
+Ridge,TAN,beta,market_beta,0.12323800306216534
+Ridge,TAN,market_mean,mean,0.3429521959970606
+Ridge,TAN,market_mean,variance,-0.4921074658464301
+Ridge,TAN,market_mean,beta,0.13595001525079695
+Ridge,TAN,market_mean,market_mean,1.0
+Ridge,TAN,market_mean,market_variance,-0.2651342143183353
+Ridge,TAN,market_mean,market_beta,0.37248484183475733
+Ridge,TAN,market_variance,mean,-0.29840074585344123
+Ridge,TAN,market_variance,variance,0.28368817495213805
+Ridge,TAN,market_variance,beta,0.04046463619162481
+Ridge,TAN,market_variance,market_mean,-0.2651342143183353
+Ridge,TAN,market_variance,market_variance,1.0
+Ridge,TAN,market_variance,market_beta,0.5085896836395333
+Ridge,TAN,market_beta,mean,-0.00015157420580600572
+Ridge,TAN,market_beta,variance,0.019550694899311053
+Ridge,TAN,market_beta,beta,0.12323800306216534
+Ridge,TAN,market_beta,market_mean,0.37248484183475733
+Ridge,TAN,market_beta,market_variance,0.5085896836395333
+Ridge,TAN,market_beta,market_beta,1.0
+Martin 30d,HML,mean,mean,1.0
+Martin 30d,HML,mean,variance,0.7660619119925042
+Martin 30d,HML,mean,beta,-0.07162732369854795
+Martin 30d,HML,mean,market_mean,0.13332558230718622
+Martin 30d,HML,mean,market_variance,0.11453619331783321
+Martin 30d,HML,mean,market_beta,0.016859601264527027
+Martin 30d,HML,variance,mean,0.7660619119925042
+Martin 30d,HML,variance,variance,1.0
+Martin 30d,HML,variance,beta,-0.03868295272657133
+Martin 30d,HML,variance,market_mean,0.10729166983584
+Martin 30d,HML,variance,market_variance,0.28368817495213805
+Martin 30d,HML,variance,market_beta,0.06232264010982018
+Martin 30d,HML,beta,mean,-0.07162732369854795
+Martin 30d,HML,beta,variance,-0.03868295272657133
+Martin 30d,HML,beta,beta,1.0
+Martin 30d,HML,beta,market_mean,0.06093821361601727
+Martin 30d,HML,beta,market_variance,0.06242848887155225
+Martin 30d,HML,beta,market_beta,0.1683752233242552
+Martin 30d,HML,market_mean,mean,0.13332558230718622
+Martin 30d,HML,market_mean,variance,0.10729166983584
+Martin 30d,HML,market_mean,beta,0.06093821361601727
+Martin 30d,HML,market_mean,market_mean,1.0
+Martin 30d,HML,market_mean,market_variance,0.8408124352393846
+Martin 30d,HML,market_mean,market_beta,-0.20841367072668665
+Martin 30d,HML,market_variance,mean,0.11453619331783321
+Martin 30d,HML,market_variance,variance,0.28368817495213805
+Martin 30d,HML,market_variance,beta,0.06242848887155225
+Martin 30d,HML,market_variance,market_mean,0.8408124352393846
+Martin 30d,HML,market_variance,market_variance,1.0
+Martin 30d,HML,market_variance,market_beta,-0.14194893839619588
+Martin 30d,HML,market_beta,mean,0.016859601264527027
+Martin 30d,HML,market_beta,variance,0.06232264010982018
+Martin 30d,HML,market_beta,beta,0.1683752233242552
+Martin 30d,HML,market_beta,market_mean,-0.20841367072668665
+Martin 30d,HML,market_beta,market_variance,-0.14194893839619588
+Martin 30d,HML,market_beta,market_beta,1.0
+Martin 30d,RMW,mean,mean,1.0
+Martin 30d,RMW,mean,variance,0.7660619119925042
+Martin 30d,RMW,mean,beta,0.10978766311561108
+Martin 30d,RMW,mean,market_mean,0.13332558230718622
+Martin 30d,RMW,mean,market_variance,0.11453619331783321
+Martin 30d,RMW,mean,market_beta,0.02503215443471648
+Martin 30d,RMW,variance,mean,0.7660619119925042
+Martin 30d,RMW,variance,variance,1.0
+Martin 30d,RMW,variance,beta,0.07284459651253952
+Martin 30d,RMW,variance,market_mean,0.10729166983584
+Martin 30d,RMW,variance,market_variance,0.28368817495213805
+Martin 30d,RMW,variance,market_beta,0.08861301396209957
+Martin 30d,RMW,beta,mean,0.10978766311561108
+Martin 30d,RMW,beta,variance,0.07284459651253952
+Martin 30d,RMW,beta,beta,1.0
+Martin 30d,RMW,beta,market_mean,0.07293015097204948
+Martin 30d,RMW,beta,market_variance,0.06856170817219844
+Martin 30d,RMW,beta,market_beta,0.07411696777471453
+Martin 30d,RMW,market_mean,mean,0.13332558230718622
+Martin 30d,RMW,market_mean,variance,0.10729166983584
+Martin 30d,RMW,market_mean,beta,0.07293015097204948
+Martin 30d,RMW,market_mean,market_mean,1.0
+Martin 30d,RMW,market_mean,market_variance,0.8408124352393846
+Martin 30d,RMW,market_mean,market_beta,-0.5222212446921973
+Martin 30d,RMW,market_variance,mean,0.11453619331783321
+Martin 30d,RMW,market_variance,variance,0.28368817495213805
+Martin 30d,RMW,market_variance,beta,0.06856170817219844
+Martin 30d,RMW,market_variance,market_mean,0.8408124352393846
+Martin 30d,RMW,market_variance,market_variance,1.0
+Martin 30d,RMW,market_variance,market_beta,-0.37352593172840337
+Martin 30d,RMW,market_beta,mean,0.02503215443471648
+Martin 30d,RMW,market_beta,variance,0.08861301396209957
+Martin 30d,RMW,market_beta,beta,0.07411696777471453
+Martin 30d,RMW,market_beta,market_mean,-0.5222212446921973
+Martin 30d,RMW,market_beta,market_variance,-0.37352593172840337
+Martin 30d,RMW,market_beta,market_beta,1.0
+Martin 30d,CMA,mean,mean,1.0
+Martin 30d,CMA,mean,variance,0.7660619119925042
+Martin 30d,CMA,mean,beta,-0.2690658624935751
+Martin 30d,CMA,mean,market_mean,0.13332558230718622
+Martin 30d,CMA,mean,market_variance,0.11453619331783321
+Martin 30d,CMA,mean,market_beta,-0.026803391250180237
+Martin 30d,CMA,variance,mean,0.7660619119925042
+Martin 30d,CMA,variance,variance,1.0
+Martin 30d,CMA,variance,beta,-0.1758933369415199
+Martin 30d,CMA,variance,market_mean,0.10729166983584
+Martin 30d,CMA,variance,market_variance,0.28368817495213805
+Martin 30d,CMA,variance,market_beta,0.013319664000410462
+Martin 30d,CMA,beta,mean,-0.2690658624935751
+Martin 30d,CMA,beta,variance,-0.1758933369415199
+Martin 30d,CMA,beta,beta,1.0
+Martin 30d,CMA,beta,market_mean,0.037326552631898914
+Martin 30d,CMA,beta,market_variance,0.04232132504047118
+Martin 30d,CMA,beta,market_beta,0.12438113836130678
+Martin 30d,CMA,market_mean,mean,0.13332558230718622
+Martin 30d,CMA,market_mean,variance,0.10729166983584
+Martin 30d,CMA,market_mean,beta,0.037326552631898914
+Martin 30d,CMA,market_mean,market_mean,1.0
+Martin 30d,CMA,market_mean,market_variance,0.8408124352393846
+Martin 30d,CMA,market_mean,market_beta,-0.33139476988335004
+Martin 30d,CMA,market_variance,mean,0.11453619331783321
+Martin 30d,CMA,market_variance,variance,0.28368817495213805
+Martin 30d,CMA,market_variance,beta,0.04232132504047118
+Martin 30d,CMA,market_variance,market_mean,0.8408124352393846
+Martin 30d,CMA,market_variance,market_variance,1.0
+Martin 30d,CMA,market_variance,market_beta,-0.26107721372519194
+Martin 30d,CMA,market_beta,mean,-0.026803391250180237
+Martin 30d,CMA,market_beta,variance,0.013319664000410462
+Martin 30d,CMA,market_beta,beta,0.12438113836130678
+Martin 30d,CMA,market_beta,market_mean,-0.33139476988335004
+Martin 30d,CMA,market_beta,market_variance,-0.26107721372519194
+Martin 30d,CMA,market_beta,market_beta,1.0
+Martin 30d,UMD,mean,mean,1.0
+Martin 30d,UMD,mean,variance,0.7660619119925042
+Martin 30d,UMD,mean,beta,-0.3648879861863942
+Martin 30d,UMD,mean,market_mean,0.13332558230718622
+Martin 30d,UMD,mean,market_variance,0.11453619331783321
+Martin 30d,UMD,mean,market_beta,-0.0839952174169434
+Martin 30d,UMD,variance,mean,0.7660619119925042
+Martin 30d,UMD,variance,variance,1.0
+Martin 30d,UMD,variance,beta,-0.2635897986849628
+Martin 30d,UMD,variance,market_mean,0.10729166983584
+Martin 30d,UMD,variance,market_variance,0.28368817495213805
+Martin 30d,UMD,variance,market_beta,-0.06161816126951388
+Martin 30d,UMD,beta,mean,-0.3648879861863942
+Martin 30d,UMD,beta,variance,-0.2635897986849628
+Martin 30d,UMD,beta,beta,1.0
+Martin 30d,UMD,beta,market_mean,-0.024176599443561646
+Martin 30d,UMD,beta,market_variance,-0.01650423955473664
+Martin 30d,UMD,beta,market_beta,0.1847837915542355
+Martin 30d,UMD,market_mean,mean,0.13332558230718622
+Martin 30d,UMD,market_mean,variance,0.10729166983584
+Martin 30d,UMD,market_mean,beta,-0.024176599443561646
+Martin 30d,UMD,market_mean,market_mean,1.0
+Martin 30d,UMD,market_mean,market_variance,0.8408124352393846
+Martin 30d,UMD,market_mean,market_beta,-0.5533382471775711
+Martin 30d,UMD,market_variance,mean,0.11453619331783321
+Martin 30d,UMD,market_variance,variance,0.28368817495213805
+Martin 30d,UMD,market_variance,beta,-0.01650423955473664
+Martin 30d,UMD,market_variance,market_mean,0.8408124352393846
+Martin 30d,UMD,market_variance,market_variance,1.0
+Martin 30d,UMD,market_variance,market_beta,-0.4186448998253407
+Martin 30d,UMD,market_beta,mean,-0.0839952174169434
+Martin 30d,UMD,market_beta,variance,-0.06161816126951388
+Martin 30d,UMD,market_beta,beta,0.1847837915542355
+Martin 30d,UMD,market_beta,market_mean,-0.5533382471775711
+Martin 30d,UMD,market_beta,market_variance,-0.4186448998253407
+Martin 30d,UMD,market_beta,market_beta,1.0
+Martin 30d,BAB,mean,mean,1.0
+Martin 30d,BAB,mean,variance,0.7660619119925042
+Martin 30d,BAB,mean,beta,
+Martin 30d,BAB,mean,market_mean,0.13332558230718622
+Martin 30d,BAB,mean,market_variance,0.11453619331783321
+Martin 30d,BAB,mean,market_beta,
+Martin 30d,BAB,variance,mean,0.7660619119925042
+Martin 30d,BAB,variance,variance,1.0
+Martin 30d,BAB,variance,beta,
+Martin 30d,BAB,variance,market_mean,0.10729166983584
+Martin 30d,BAB,variance,market_variance,0.28368817495213805
+Martin 30d,BAB,variance,market_beta,
+Martin 30d,BAB,beta,mean,
+Martin 30d,BAB,beta,variance,
+Martin 30d,BAB,beta,beta,
+Martin 30d,BAB,beta,market_mean,
+Martin 30d,BAB,beta,market_variance,
+Martin 30d,BAB,beta,market_beta,
+Martin 30d,BAB,market_mean,mean,0.13332558230718622
+Martin 30d,BAB,market_mean,variance,0.10729166983584
+Martin 30d,BAB,market_mean,beta,
+Martin 30d,BAB,market_mean,market_mean,1.0
+Martin 30d,BAB,market_mean,market_variance,0.8408124352393846
+Martin 30d,BAB,market_mean,market_beta,
+Martin 30d,BAB,market_variance,mean,0.11453619331783321
+Martin 30d,BAB,market_variance,variance,0.28368817495213805
+Martin 30d,BAB,market_variance,beta,
+Martin 30d,BAB,market_variance,market_mean,0.8408124352393846
+Martin 30d,BAB,market_variance,market_variance,1.0
+Martin 30d,BAB,market_variance,market_beta,
+Martin 30d,BAB,market_beta,mean,
+Martin 30d,BAB,market_beta,variance,
+Martin 30d,BAB,market_beta,beta,
+Martin 30d,BAB,market_beta,market_mean,
+Martin 30d,BAB,market_beta,market_variance,
+Martin 30d,BAB,market_beta,market_beta,
+Martin 30d,TAN,mean,mean,1.0
+Martin 30d,TAN,mean,variance,0.7660619119925042
+Martin 30d,TAN,mean,beta,-0.3203820818629909
+Martin 30d,TAN,mean,market_mean,0.13332558230718622
+Martin 30d,TAN,mean,market_variance,0.11453619331783321
+Martin 30d,TAN,mean,market_beta,0.05731639120760776
+Martin 30d,TAN,variance,mean,0.7660619119925042
+Martin 30d,TAN,variance,variance,1.0
+Martin 30d,TAN,variance,beta,-0.22227897883000144
+Martin 30d,TAN,variance,market_mean,0.10729166983584
+Martin 30d,TAN,variance,market_variance,0.28368817495213805
+Martin 30d,TAN,variance,market_beta,0.019550694899311053
+Martin 30d,TAN,beta,mean,-0.3203820818629909
+Martin 30d,TAN,beta,variance,-0.22227897883000144
+Martin 30d,TAN,beta,beta,1.0
+Martin 30d,TAN,beta,market_mean,0.03547502853999751
+Martin 30d,TAN,beta,market_variance,0.04046463619162481
+Martin 30d,TAN,beta,market_beta,0.12323800306216534
+Martin 30d,TAN,market_mean,mean,0.13332558230718622
+Martin 30d,TAN,market_mean,variance,0.10729166983584
+Martin 30d,TAN,market_mean,beta,0.03547502853999751
+Martin 30d,TAN,market_mean,market_mean,1.0
+Martin 30d,TAN,market_mean,market_variance,0.8408124352393846
+Martin 30d,TAN,market_mean,market_beta,0.6492225085742993
+Martin 30d,TAN,market_variance,mean,0.11453619331783321
+Martin 30d,TAN,market_variance,variance,0.28368817495213805
+Martin 30d,TAN,market_variance,beta,0.04046463619162481
+Martin 30d,TAN,market_variance,market_mean,0.8408124352393846
+Martin 30d,TAN,market_variance,market_variance,1.0
+Martin 30d,TAN,market_variance,market_beta,0.5085896836395333
+Martin 30d,TAN,market_beta,mean,0.05731639120760776
+Martin 30d,TAN,market_beta,variance,0.019550694899311053
+Martin 30d,TAN,market_beta,beta,0.12323800306216534
+Martin 30d,TAN,market_beta,market_mean,0.6492225085742993
+Martin 30d,TAN,market_beta,market_variance,0.5085896836395333
+Martin 30d,TAN,market_beta,market_beta,1.0
+KP recursive,HML,mean,mean,1.0
+KP recursive,HML,mean,variance,-0.20715315908840684
+KP recursive,HML,mean,beta,-0.15834916990981987
+KP recursive,HML,mean,market_mean,0.2798420401970443
+KP recursive,HML,mean,market_variance,-0.020192959161389377
+KP recursive,HML,mean,market_beta,-0.09522396982597131
+KP recursive,HML,variance,mean,-0.20715315908840684
+KP recursive,HML,variance,variance,1.0
+KP recursive,HML,variance,beta,-0.03868295272657133
+KP recursive,HML,variance,market_mean,-0.04076294591082901
+KP recursive,HML,variance,market_variance,0.28368817495213805
+KP recursive,HML,variance,market_beta,0.06232264010982018
+KP recursive,HML,beta,mean,-0.15834916990981987
+KP recursive,HML,beta,variance,-0.03868295272657133
+KP recursive,HML,beta,beta,1.0
+KP recursive,HML,beta,market_mean,-0.029598330542488335
+KP recursive,HML,beta,market_variance,0.06242848887155225
+KP recursive,HML,beta,market_beta,0.1683752233242552
+KP recursive,HML,market_mean,mean,0.2798420401970443
+KP recursive,HML,market_mean,variance,-0.04076294591082901
+KP recursive,HML,market_mean,beta,-0.029598330542488335
+KP recursive,HML,market_mean,market_mean,1.0
+KP recursive,HML,market_mean,market_variance,0.04819203905769352
+KP recursive,HML,market_mean,market_beta,-0.2495547357259388
+KP recursive,HML,market_variance,mean,-0.020192959161389377
+KP recursive,HML,market_variance,variance,0.28368817495213805
+KP recursive,HML,market_variance,beta,0.06242848887155225
+KP recursive,HML,market_variance,market_mean,0.04819203905769352
+KP recursive,HML,market_variance,market_variance,1.0
+KP recursive,HML,market_variance,market_beta,-0.14194893839619588
+KP recursive,HML,market_beta,mean,-0.09522396982597131
+KP recursive,HML,market_beta,variance,0.06232264010982018
+KP recursive,HML,market_beta,beta,0.1683752233242552
+KP recursive,HML,market_beta,market_mean,-0.2495547357259388
+KP recursive,HML,market_beta,market_variance,-0.14194893839619588
+KP recursive,HML,market_beta,market_beta,1.0
+KP recursive,RMW,mean,mean,1.0
+KP recursive,RMW,mean,variance,-0.20715315908840684
+KP recursive,RMW,mean,beta,-0.07072391226792853
+KP recursive,RMW,mean,market_mean,0.2798420401970443
+KP recursive,RMW,mean,market_variance,-0.020192959161389377
+KP recursive,RMW,mean,market_beta,0.006400113126968749
+KP recursive,RMW,variance,mean,-0.20715315908840684
+KP recursive,RMW,variance,variance,1.0
+KP recursive,RMW,variance,beta,0.07284459651253952
+KP recursive,RMW,variance,market_mean,-0.04076294591082901
+KP recursive,RMW,variance,market_variance,0.28368817495213805
+KP recursive,RMW,variance,market_beta,0.08861301396209957
+KP recursive,RMW,beta,mean,-0.07072391226792853
+KP recursive,RMW,beta,variance,0.07284459651253952
+KP recursive,RMW,beta,beta,1.0
+KP recursive,RMW,beta,market_mean,0.04528503045427047
+KP recursive,RMW,beta,market_variance,0.06856170817219844
+KP recursive,RMW,beta,market_beta,0.07411696777471453
+KP recursive,RMW,market_mean,mean,0.2798420401970443
+KP recursive,RMW,market_mean,variance,-0.04076294591082901
+KP recursive,RMW,market_mean,beta,0.04528503045427047
+KP recursive,RMW,market_mean,market_mean,1.0
+KP recursive,RMW,market_mean,market_variance,0.04819203905769352
+KP recursive,RMW,market_mean,market_beta,-0.19726622182279657
+KP recursive,RMW,market_variance,mean,-0.020192959161389377
+KP recursive,RMW,market_variance,variance,0.28368817495213805
+KP recursive,RMW,market_variance,beta,0.06856170817219844
+KP recursive,RMW,market_variance,market_mean,0.04819203905769352
+KP recursive,RMW,market_variance,market_variance,1.0
+KP recursive,RMW,market_variance,market_beta,-0.37352593172840337
+KP recursive,RMW,market_beta,mean,0.006400113126968749
+KP recursive,RMW,market_beta,variance,0.08861301396209957
+KP recursive,RMW,market_beta,beta,0.07411696777471453
+KP recursive,RMW,market_beta,market_mean,-0.19726622182279657
+KP recursive,RMW,market_beta,market_variance,-0.37352593172840337
+KP recursive,RMW,market_beta,market_beta,1.0
+KP recursive,CMA,mean,mean,1.0
+KP recursive,CMA,mean,variance,-0.20715315908840684
+KP recursive,CMA,mean,beta,0.10632646772679748
+KP recursive,CMA,mean,market_mean,0.2798420401970443
+KP recursive,CMA,mean,market_variance,-0.020192959161389377
+KP recursive,CMA,mean,market_beta,-0.018544518596769408
+KP recursive,CMA,variance,mean,-0.20715315908840684
+KP recursive,CMA,variance,variance,1.0
+KP recursive,CMA,variance,beta,-0.1758933369415199
+KP recursive,CMA,variance,market_mean,-0.04076294591082901
+KP recursive,CMA,variance,market_variance,0.28368817495213805
+KP recursive,CMA,variance,market_beta,0.013319664000410462
+KP recursive,CMA,beta,mean,0.10632646772679748
+KP recursive,CMA,beta,variance,-0.1758933369415199
+KP recursive,CMA,beta,beta,1.0
+KP recursive,CMA,beta,market_mean,0.04330540051459768
+KP recursive,CMA,beta,market_variance,0.04232132504047118
+KP recursive,CMA,beta,market_beta,0.12438113836130678
+KP recursive,CMA,market_mean,mean,0.2798420401970443
+KP recursive,CMA,market_mean,variance,-0.04076294591082901
+KP recursive,CMA,market_mean,beta,0.04330540051459768
+KP recursive,CMA,market_mean,market_mean,1.0
+KP recursive,CMA,market_mean,market_variance,0.04819203905769352
+KP recursive,CMA,market_mean,market_beta,-0.021628095655554732
+KP recursive,CMA,market_variance,mean,-0.020192959161389377
+KP recursive,CMA,market_variance,variance,0.28368817495213805
+KP recursive,CMA,market_variance,beta,0.04232132504047118
+KP recursive,CMA,market_variance,market_mean,0.04819203905769352
+KP recursive,CMA,market_variance,market_variance,1.0
+KP recursive,CMA,market_variance,market_beta,-0.26107721372519194
+KP recursive,CMA,market_beta,mean,-0.018544518596769408
+KP recursive,CMA,market_beta,variance,0.013319664000410462
+KP recursive,CMA,market_beta,beta,0.12438113836130678
+KP recursive,CMA,market_beta,market_mean,-0.021628095655554732
+KP recursive,CMA,market_beta,market_variance,-0.26107721372519194
+KP recursive,CMA,market_beta,market_beta,1.0
+KP recursive,UMD,mean,mean,1.0
+KP recursive,UMD,mean,variance,-0.20715315908840684
+KP recursive,UMD,mean,beta,0.3420674961567072
+KP recursive,UMD,mean,market_mean,0.2798420401970443
+KP recursive,UMD,mean,market_variance,-0.020192959161389377
+KP recursive,UMD,mean,market_beta,0.08780540113789707
+KP recursive,UMD,variance,mean,-0.20715315908840684
+KP recursive,UMD,variance,variance,1.0
+KP recursive,UMD,variance,beta,-0.2635897986849628
+KP recursive,UMD,variance,market_mean,-0.04076294591082901
+KP recursive,UMD,variance,market_variance,0.28368817495213805
+KP recursive,UMD,variance,market_beta,-0.06161816126951388
+KP recursive,UMD,beta,mean,0.3420674961567072
+KP recursive,UMD,beta,variance,-0.2635897986849628
+KP recursive,UMD,beta,beta,1.0
+KP recursive,UMD,beta,market_mean,0.09858279938496879
+KP recursive,UMD,beta,market_variance,-0.01650423955473664
+KP recursive,UMD,beta,market_beta,0.1847837915542355
+KP recursive,UMD,market_mean,mean,0.2798420401970443
+KP recursive,UMD,market_mean,variance,-0.04076294591082901
+KP recursive,UMD,market_mean,beta,0.09858279938496879
+KP recursive,UMD,market_mean,market_mean,1.0
+KP recursive,UMD,market_mean,market_variance,0.04819203905769352
+KP recursive,UMD,market_mean,market_beta,0.23215787867872947
+KP recursive,UMD,market_variance,mean,-0.020192959161389377
+KP recursive,UMD,market_variance,variance,0.28368817495213805
+KP recursive,UMD,market_variance,beta,-0.01650423955473664
+KP recursive,UMD,market_variance,market_mean,0.04819203905769352
+KP recursive,UMD,market_variance,market_variance,1.0
+KP recursive,UMD,market_variance,market_beta,-0.4186448998253407
+KP recursive,UMD,market_beta,mean,0.08780540113789707
+KP recursive,UMD,market_beta,variance,-0.06161816126951388
+KP recursive,UMD,market_beta,beta,0.1847837915542355
+KP recursive,UMD,market_beta,market_mean,0.23215787867872947
+KP recursive,UMD,market_beta,market_variance,-0.4186448998253407
+KP recursive,UMD,market_beta,market_beta,1.0
+KP recursive,BAB,mean,mean,1.0
+KP recursive,BAB,mean,variance,-0.20715315908840684
+KP recursive,BAB,mean,beta,
+KP recursive,BAB,mean,market_mean,0.2798420401970443
+KP recursive,BAB,mean,market_variance,-0.020192959161389377
+KP recursive,BAB,mean,market_beta,
+KP recursive,BAB,variance,mean,-0.20715315908840684
+KP recursive,BAB,variance,variance,1.0
+KP recursive,BAB,variance,beta,
+KP recursive,BAB,variance,market_mean,-0.04076294591082901
+KP recursive,BAB,variance,market_variance,0.28368817495213805
+KP recursive,BAB,variance,market_beta,
+KP recursive,BAB,beta,mean,
+KP recursive,BAB,beta,variance,
+KP recursive,BAB,beta,beta,
+KP recursive,BAB,beta,market_mean,
+KP recursive,BAB,beta,market_variance,
+KP recursive,BAB,beta,market_beta,
+KP recursive,BAB,market_mean,mean,0.2798420401970443
+KP recursive,BAB,market_mean,variance,-0.04076294591082901
+KP recursive,BAB,market_mean,beta,
+KP recursive,BAB,market_mean,market_mean,1.0
+KP recursive,BAB,market_mean,market_variance,0.04819203905769352
+KP recursive,BAB,market_mean,market_beta,
+KP recursive,BAB,market_variance,mean,-0.020192959161389377
+KP recursive,BAB,market_variance,variance,0.28368817495213805
+KP recursive,BAB,market_variance,beta,
+KP recursive,BAB,market_variance,market_mean,0.04819203905769352
+KP recursive,BAB,market_variance,market_variance,1.0
+KP recursive,BAB,market_variance,market_beta,
+KP recursive,BAB,market_beta,mean,
+KP recursive,BAB,market_beta,variance,
+KP recursive,BAB,market_beta,beta,
+KP recursive,BAB,market_beta,market_mean,
+KP recursive,BAB,market_beta,market_variance,
+KP recursive,BAB,market_beta,market_beta,
+KP recursive,TAN,mean,mean,1.0
+KP recursive,TAN,mean,variance,-0.20715315908840684
+KP recursive,TAN,mean,beta,0.2836610245925951
+KP recursive,TAN,mean,market_mean,0.2798420401970443
+KP recursive,TAN,mean,market_variance,-0.020192959161389377
+KP recursive,TAN,mean,market_beta,0.03251893574451384
+KP recursive,TAN,variance,mean,-0.20715315908840684
+KP recursive,TAN,variance,variance,1.0
+KP recursive,TAN,variance,beta,-0.22227897883000144
+KP recursive,TAN,variance,market_mean,-0.04076294591082901
+KP recursive,TAN,variance,market_variance,0.28368817495213805
+KP recursive,TAN,variance,market_beta,0.019550694899311053
+KP recursive,TAN,beta,mean,0.2836610245925951
+KP recursive,TAN,beta,variance,-0.22227897883000144
+KP recursive,TAN,beta,beta,1.0
+KP recursive,TAN,beta,market_mean,0.12023124540434395
+KP recursive,TAN,beta,market_variance,0.04046463619162481
+KP recursive,TAN,beta,market_beta,0.12323800306216534
+KP recursive,TAN,market_mean,mean,0.2798420401970443
+KP recursive,TAN,market_mean,variance,-0.04076294591082901
+KP recursive,TAN,market_mean,beta,0.12023124540434395
+KP recursive,TAN,market_mean,market_mean,1.0
+KP recursive,TAN,market_mean,market_variance,0.04819203905769352
+KP recursive,TAN,market_mean,market_beta,0.4344015964865791
+KP recursive,TAN,market_variance,mean,-0.020192959161389377
+KP recursive,TAN,market_variance,variance,0.28368817495213805
+KP recursive,TAN,market_variance,beta,0.04046463619162481
+KP recursive,TAN,market_variance,market_mean,0.04819203905769352
+KP recursive,TAN,market_variance,market_variance,1.0
+KP recursive,TAN,market_variance,market_beta,0.5085896836395333
+KP recursive,TAN,market_beta,mean,0.03251893574451384
+KP recursive,TAN,market_beta,variance,0.019550694899311053
+KP recursive,TAN,market_beta,beta,0.12323800306216534
+KP recursive,TAN,market_beta,market_mean,0.4344015964865791
+KP recursive,TAN,market_beta,market_variance,0.5085896836395333
+KP recursive,TAN,market_beta,market_beta,1.0
+KP controlled in-sample,HML,mean,mean,1.0
+KP controlled in-sample,HML,mean,variance,0.06456071348294667
+KP controlled in-sample,HML,mean,beta,0.6204752742807413
+KP controlled in-sample,HML,mean,market_mean,0.25252954872185235
+KP controlled in-sample,HML,mean,market_variance,0.2389502827840244
+KP controlled in-sample,HML,mean,market_beta,0.03436188114816586
+KP controlled in-sample,HML,variance,mean,0.06456071348294667
+KP controlled in-sample,HML,variance,variance,1.0
+KP controlled in-sample,HML,variance,beta,-0.03868295272657133
+KP controlled in-sample,HML,variance,market_mean,0.31670914048952264
+KP controlled in-sample,HML,variance,market_variance,0.28368817495213805
+KP controlled in-sample,HML,variance,market_beta,0.06232264010982018
+KP controlled in-sample,HML,beta,mean,0.6204752742807413
+KP controlled in-sample,HML,beta,variance,-0.03868295272657133
+KP controlled in-sample,HML,beta,beta,1.0
+KP controlled in-sample,HML,beta,market_mean,0.10064836612641741
+KP controlled in-sample,HML,beta,market_variance,0.06242848887155225
+KP controlled in-sample,HML,beta,market_beta,0.1683752233242552
+KP controlled in-sample,HML,market_mean,mean,0.25252954872185235
+KP controlled in-sample,HML,market_mean,variance,0.31670914048952264
+KP controlled in-sample,HML,market_mean,beta,0.10064836612641741
+KP controlled in-sample,HML,market_mean,market_mean,1.0
+KP controlled in-sample,HML,market_mean,market_variance,0.49076750978761546
+KP controlled in-sample,HML,market_mean,market_beta,0.39755039284420773
+KP controlled in-sample,HML,market_variance,mean,0.2389502827840244
+KP controlled in-sample,HML,market_variance,variance,0.28368817495213805
+KP controlled in-sample,HML,market_variance,beta,0.06242848887155225
+KP controlled in-sample,HML,market_variance,market_mean,0.49076750978761546
+KP controlled in-sample,HML,market_variance,market_variance,1.0
+KP controlled in-sample,HML,market_variance,market_beta,-0.14194893839619588
+KP controlled in-sample,HML,market_beta,mean,0.03436188114816586
+KP controlled in-sample,HML,market_beta,variance,0.06232264010982018
+KP controlled in-sample,HML,market_beta,beta,0.1683752233242552
+KP controlled in-sample,HML,market_beta,market_mean,0.39755039284420773
+KP controlled in-sample,HML,market_beta,market_variance,-0.14194893839619588
+KP controlled in-sample,HML,market_beta,market_beta,1.0
+KP controlled in-sample,RMW,mean,mean,1.0
+KP controlled in-sample,RMW,mean,variance,0.06456071348294667
+KP controlled in-sample,RMW,mean,beta,0.411507454634389
+KP controlled in-sample,RMW,mean,market_mean,0.25252954872185235
+KP controlled in-sample,RMW,mean,market_variance,0.2389502827840244
+KP controlled in-sample,RMW,mean,market_beta,-0.12700393958624176
+KP controlled in-sample,RMW,variance,mean,0.06456071348294667
+KP controlled in-sample,RMW,variance,variance,1.0
+KP controlled in-sample,RMW,variance,beta,0.07284459651253952
+KP controlled in-sample,RMW,variance,market_mean,0.31670914048952264
+KP controlled in-sample,RMW,variance,market_variance,0.28368817495213805
+KP controlled in-sample,RMW,variance,market_beta,0.08861301396209957
+KP controlled in-sample,RMW,beta,mean,0.411507454634389
+KP controlled in-sample,RMW,beta,variance,0.07284459651253952
+KP controlled in-sample,RMW,beta,beta,1.0
+KP controlled in-sample,RMW,beta,market_mean,0.09214095874792562
+KP controlled in-sample,RMW,beta,market_variance,0.06856170817219844
+KP controlled in-sample,RMW,beta,market_beta,0.07411696777471453
+KP controlled in-sample,RMW,market_mean,mean,0.25252954872185235
+KP controlled in-sample,RMW,market_mean,variance,0.31670914048952264
+KP controlled in-sample,RMW,market_mean,beta,0.09214095874792562
+KP controlled in-sample,RMW,market_mean,market_mean,1.0
+KP controlled in-sample,RMW,market_mean,market_variance,0.49076750978761546
+KP controlled in-sample,RMW,market_mean,market_beta,0.08881937582041731
+KP controlled in-sample,RMW,market_variance,mean,0.2389502827840244
+KP controlled in-sample,RMW,market_variance,variance,0.28368817495213805
+KP controlled in-sample,RMW,market_variance,beta,0.06856170817219844
+KP controlled in-sample,RMW,market_variance,market_mean,0.49076750978761546
+KP controlled in-sample,RMW,market_variance,market_variance,1.0
+KP controlled in-sample,RMW,market_variance,market_beta,-0.37352593172840337
+KP controlled in-sample,RMW,market_beta,mean,-0.12700393958624176
+KP controlled in-sample,RMW,market_beta,variance,0.08861301396209957
+KP controlled in-sample,RMW,market_beta,beta,0.07411696777471453
+KP controlled in-sample,RMW,market_beta,market_mean,0.08881937582041731
+KP controlled in-sample,RMW,market_beta,market_variance,-0.37352593172840337
+KP controlled in-sample,RMW,market_beta,market_beta,1.0
+KP controlled in-sample,CMA,mean,mean,1.0
+KP controlled in-sample,CMA,mean,variance,0.06456071348294667
+KP controlled in-sample,CMA,mean,beta,0.43964069306785686
+KP controlled in-sample,CMA,mean,market_mean,0.25252954872185235
+KP controlled in-sample,CMA,mean,market_variance,0.2389502827840244
+KP controlled in-sample,CMA,mean,market_beta,-0.03501479841727717
+KP controlled in-sample,CMA,variance,mean,0.06456071348294667
+KP controlled in-sample,CMA,variance,variance,1.0
+KP controlled in-sample,CMA,variance,beta,-0.1758933369415199
+KP controlled in-sample,CMA,variance,market_mean,0.31670914048952264
+KP controlled in-sample,CMA,variance,market_variance,0.28368817495213805
+KP controlled in-sample,CMA,variance,market_beta,0.013319664000410462
+KP controlled in-sample,CMA,beta,mean,0.43964069306785686
+KP controlled in-sample,CMA,beta,variance,-0.1758933369415199
+KP controlled in-sample,CMA,beta,beta,1.0
+KP controlled in-sample,CMA,beta,market_mean,0.011217859776376845
+KP controlled in-sample,CMA,beta,market_variance,0.04232132504047118
+KP controlled in-sample,CMA,beta,market_beta,0.12438113836130678
+KP controlled in-sample,CMA,market_mean,mean,0.25252954872185235
+KP controlled in-sample,CMA,market_mean,variance,0.31670914048952264
+KP controlled in-sample,CMA,market_mean,beta,0.011217859776376845
+KP controlled in-sample,CMA,market_mean,market_mean,1.0
+KP controlled in-sample,CMA,market_mean,market_variance,0.49076750978761546
+KP controlled in-sample,CMA,market_mean,market_beta,0.26161827742854743
+KP controlled in-sample,CMA,market_variance,mean,0.2389502827840244
+KP controlled in-sample,CMA,market_variance,variance,0.28368817495213805
+KP controlled in-sample,CMA,market_variance,beta,0.04232132504047118
+KP controlled in-sample,CMA,market_variance,market_mean,0.49076750978761546
+KP controlled in-sample,CMA,market_variance,market_variance,1.0
+KP controlled in-sample,CMA,market_variance,market_beta,-0.26107721372519194
+KP controlled in-sample,CMA,market_beta,mean,-0.03501479841727717
+KP controlled in-sample,CMA,market_beta,variance,0.013319664000410462
+KP controlled in-sample,CMA,market_beta,beta,0.12438113836130678
+KP controlled in-sample,CMA,market_beta,market_mean,0.26161827742854743
+KP controlled in-sample,CMA,market_beta,market_variance,-0.26107721372519194
+KP controlled in-sample,CMA,market_beta,market_beta,1.0
+KP controlled in-sample,UMD,mean,mean,1.0
+KP controlled in-sample,UMD,mean,variance,0.06456071348294667
+KP controlled in-sample,UMD,mean,beta,0.35367007995940575
+KP controlled in-sample,UMD,mean,market_mean,0.25252954872185235
+KP controlled in-sample,UMD,mean,market_variance,0.2389502827840244
+KP controlled in-sample,UMD,mean,market_beta,-0.0969761532588728
+KP controlled in-sample,UMD,variance,mean,0.06456071348294667
+KP controlled in-sample,UMD,variance,variance,1.0
+KP controlled in-sample,UMD,variance,beta,-0.2635897986849628
+KP controlled in-sample,UMD,variance,market_mean,0.31670914048952264
+KP controlled in-sample,UMD,variance,market_variance,0.28368817495213805
+KP controlled in-sample,UMD,variance,market_beta,-0.06161816126951388
+KP controlled in-sample,UMD,beta,mean,0.35367007995940575
+KP controlled in-sample,UMD,beta,variance,-0.2635897986849628
+KP controlled in-sample,UMD,beta,beta,1.0
+KP controlled in-sample,UMD,beta,market_mean,-0.046030892353339604
+KP controlled in-sample,UMD,beta,market_variance,-0.01650423955473664
+KP controlled in-sample,UMD,beta,market_beta,0.1847837915542355
+KP controlled in-sample,UMD,market_mean,mean,0.25252954872185235
+KP controlled in-sample,UMD,market_mean,variance,0.31670914048952264
+KP controlled in-sample,UMD,market_mean,beta,-0.046030892353339604
+KP controlled in-sample,UMD,market_mean,market_mean,1.0
+KP controlled in-sample,UMD,market_mean,market_variance,0.49076750978761546
+KP controlled in-sample,UMD,market_mean,market_beta,0.11638182163402144
+KP controlled in-sample,UMD,market_variance,mean,0.2389502827840244
+KP controlled in-sample,UMD,market_variance,variance,0.28368817495213805
+KP controlled in-sample,UMD,market_variance,beta,-0.01650423955473664
+KP controlled in-sample,UMD,market_variance,market_mean,0.49076750978761546
+KP controlled in-sample,UMD,market_variance,market_variance,1.0
+KP controlled in-sample,UMD,market_variance,market_beta,-0.4186448998253407
+KP controlled in-sample,UMD,market_beta,mean,-0.0969761532588728
+KP controlled in-sample,UMD,market_beta,variance,-0.06161816126951388
+KP controlled in-sample,UMD,market_beta,beta,0.1847837915542355
+KP controlled in-sample,UMD,market_beta,market_mean,0.11638182163402144
+KP controlled in-sample,UMD,market_beta,market_variance,-0.4186448998253407
+KP controlled in-sample,UMD,market_beta,market_beta,1.0
+KP controlled in-sample,BAB,mean,mean,1.0
+KP controlled in-sample,BAB,mean,variance,0.06456071348294667
+KP controlled in-sample,BAB,mean,beta,
+KP controlled in-sample,BAB,mean,market_mean,0.25252954872185235
+KP controlled in-sample,BAB,mean,market_variance,0.2389502827840244
+KP controlled in-sample,BAB,mean,market_beta,
+KP controlled in-sample,BAB,variance,mean,0.06456071348294667
+KP controlled in-sample,BAB,variance,variance,1.0
+KP controlled in-sample,BAB,variance,beta,
+KP controlled in-sample,BAB,variance,market_mean,0.31670914048952264
+KP controlled in-sample,BAB,variance,market_variance,0.28368817495213805
+KP controlled in-sample,BAB,variance,market_beta,
+KP controlled in-sample,BAB,beta,mean,
+KP controlled in-sample,BAB,beta,variance,
+KP controlled in-sample,BAB,beta,beta,
+KP controlled in-sample,BAB,beta,market_mean,
+KP controlled in-sample,BAB,beta,market_variance,
+KP controlled in-sample,BAB,beta,market_beta,
+KP controlled in-sample,BAB,market_mean,mean,0.25252954872185235
+KP controlled in-sample,BAB,market_mean,variance,0.31670914048952264
+KP controlled in-sample,BAB,market_mean,beta,
+KP controlled in-sample,BAB,market_mean,market_mean,1.0
+KP controlled in-sample,BAB,market_mean,market_variance,0.49076750978761546
+KP controlled in-sample,BAB,market_mean,market_beta,
+KP controlled in-sample,BAB,market_variance,mean,0.2389502827840244
+KP controlled in-sample,BAB,market_variance,variance,0.28368817495213805
+KP controlled in-sample,BAB,market_variance,beta,
+KP controlled in-sample,BAB,market_variance,market_mean,0.49076750978761546
+KP controlled in-sample,BAB,market_variance,market_variance,1.0
+KP controlled in-sample,BAB,market_variance,market_beta,
+KP controlled in-sample,BAB,market_beta,mean,
+KP controlled in-sample,BAB,market_beta,variance,
+KP controlled in-sample,BAB,market_beta,beta,
+KP controlled in-sample,BAB,market_beta,market_mean,
+KP controlled in-sample,BAB,market_beta,market_variance,
+KP controlled in-sample,BAB,market_beta,market_beta,
+KP controlled in-sample,TAN,mean,mean,1.0
+KP controlled in-sample,TAN,mean,variance,0.06456071348294667
+KP controlled in-sample,TAN,mean,beta,0.47047492269548086
+KP controlled in-sample,TAN,mean,market_mean,0.25252954872185235
+KP controlled in-sample,TAN,mean,market_variance,0.2389502827840244
+KP controlled in-sample,TAN,mean,market_beta,0.20394776065954345
+KP controlled in-sample,TAN,variance,mean,0.06456071348294667
+KP controlled in-sample,TAN,variance,variance,1.0
+KP controlled in-sample,TAN,variance,beta,-0.22227897883000144
+KP controlled in-sample,TAN,variance,market_mean,0.31670914048952264
+KP controlled in-sample,TAN,variance,market_variance,0.28368817495213805
+KP controlled in-sample,TAN,variance,market_beta,0.019550694899311053
+KP controlled in-sample,TAN,beta,mean,0.47047492269548086
+KP controlled in-sample,TAN,beta,variance,-0.22227897883000144
+KP controlled in-sample,TAN,beta,beta,1.0
+KP controlled in-sample,TAN,beta,market_mean,-0.011244294336527152
+KP controlled in-sample,TAN,beta,market_variance,0.04046463619162481
+KP controlled in-sample,TAN,beta,market_beta,0.12323800306216534
+KP controlled in-sample,TAN,market_mean,mean,0.25252954872185235
+KP controlled in-sample,TAN,market_mean,variance,0.31670914048952264
+KP controlled in-sample,TAN,market_mean,beta,-0.011244294336527152
+KP controlled in-sample,TAN,market_mean,market_mean,1.0
+KP controlled in-sample,TAN,market_mean,market_variance,0.49076750978761546
+KP controlled in-sample,TAN,market_mean,market_beta,0.519379172635625
+KP controlled in-sample,TAN,market_variance,mean,0.2389502827840244
+KP controlled in-sample,TAN,market_variance,variance,0.28368817495213805
+KP controlled in-sample,TAN,market_variance,beta,0.04046463619162481
+KP controlled in-sample,TAN,market_variance,market_mean,0.49076750978761546
+KP controlled in-sample,TAN,market_variance,market_variance,1.0
+KP controlled in-sample,TAN,market_variance,market_beta,0.5085896836395333
+KP controlled in-sample,TAN,market_beta,mean,0.20394776065954345
+KP controlled in-sample,TAN,market_beta,variance,0.019550694899311053
+KP controlled in-sample,TAN,market_beta,beta,0.12323800306216534
+KP controlled in-sample,TAN,market_beta,market_mean,0.519379172635625
+KP controlled in-sample,TAN,market_beta,market_variance,0.5085896836395333
+KP controlled in-sample,TAN,market_beta,market_beta,1.0
