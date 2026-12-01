@@ -7,3 +7,9 @@ __pycache__/
 
 # WRDS raw data (license: do not share)
 data/wrds/
+
+#uv files
+src
+.python-version
+pyproject.toml
+uv.lock
